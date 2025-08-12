@@ -23,5 +23,4 @@ Try it live: [https://anupamchaubey.github.io/DOM_text-Changer](https://anupamch
 - CSS3
 - JavaScript (Vanilla)
 
-## 📂 File Structure
 
